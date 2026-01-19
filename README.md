@@ -34,7 +34,7 @@ Stores customer information.
 Stores product details.
 
 | Column Name      | Description                   |
-|--------------- --|-------------------------------|
+|------------------|-------------------------------|
 | product_id       | Primary key                   |
 | product_name     | Product name                  |
 | category         | Product category              |
